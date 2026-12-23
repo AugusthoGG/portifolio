@@ -264,7 +264,7 @@ function App() {
           <div>
             <h2>Vamos <span>conversar.</span></h2>
             <p>Estou aberto a oportunidades de estágio, projetos ou parcerias na área de tecnologia.</p>
-            <a href="mailto:augustho@email.com" className="contato-botao">✉ &nbsp; Entrar em contato</a>
+            <a href="mailto:augusthogoncalves@gmail.com" className="contato-botao">✉ &nbsp; Entrar em contato</a>
           </div>
           <div className="contato-links">
             <a className="contato-github-final" href="https://github.com/AugusthoGG" target="_blank" rel="noreferrer">
