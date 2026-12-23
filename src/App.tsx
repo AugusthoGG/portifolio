@@ -293,7 +293,7 @@ function App() {
             </a>
             <a href="https://github.com/AugusthoGG" target="_blank" rel="noreferrer"><strong>●</strong> GitHub <span>↗</span></a>
             <a href="https://www.linkedin.com/in/augustho-gon%C3%A7alves-373a4235a/" target="_blank" rel="noreferrer"><strong>in</strong> LinkedIn <span>↗</span></a>
-            <a href="mailto:goncalvesaugustho@email.com"><strong>✉</strong> E-mail <span>↗</span></a>
+            <a href="mailto:augusthogoncalves@gmail.com"><strong>✉</strong> E-mail <span>↗</span></a>
           </div>
         </div>
       </section>
