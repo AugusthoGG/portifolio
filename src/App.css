@@ -813,7 +813,7 @@ h1 span {
 
   .projeto-numero { font-size: 1.35rem; }
 
-  .projeto-visual {
+  .projeto-item > .projeto-visual {
     position: relative;
     top: auto;
     left: auto;
@@ -896,8 +896,33 @@ h1 span {
 
   .case-study { padding: 1.25rem 1.25rem 3rem; }
   .case-study-header { padding-bottom: 1rem; }
-  .case-study-content { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .case-study-content h1 { font-size: clamp(2.25rem, 10vw, 3rem); }
+  .case-study-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+    margin-top: 2rem;
+  }
+  .case-study-content > div { min-width: 0; }
+  .case-study-content h1 { max-width: 100%; font-size: clamp(2.25rem, 10vw, 3rem); overflow-wrap: anywhere; }
   .case-study-summary { font-size: 1.05rem; }
+  .case-study-preview {
+    position: relative;
+    top: auto;
+    left: auto;
+    grid-column: 1;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 16rem;
+    margin: 0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .talhao-carousel { max-width: 100%; }
+  .talhao-carousel-stage { min-height: 20rem; padding: 0 2.25rem; }
+  .talhao-carousel-image { max-height: 28rem; }
+  .case-study-preview .etiquetas-imagem { width: min(100%, 26rem); height: auto; }
 }
 
