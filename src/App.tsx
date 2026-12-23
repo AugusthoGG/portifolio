@@ -122,6 +122,24 @@ function ProjectCaseStudy({ projectKey }: { projectKey: keyof typeof projectData
 
 function App() {
   const projectKey = new URLSearchParams(window.location.search).get('projeto') as keyof typeof projectData | null
+  const [activeSection, setActiveSection] = useState('inicio')
+
+  useEffect(() => {
+    const sections = ['inicio', 'projetos', 'sobre', 'contato']
+      .map((id) => document.getElementById(id))
+      .filter((section): section is HTMLElement => section !== null)
+
+    const observer = new IntersectionObserver((entries) => {
+      const visibleSections = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
+
+      if (visibleSections[0]) setActiveSection(visibleSections[0].target.id)
+    }, { rootMargin: '-25% 0px -55% 0px', threshold: [0, 0.15, 0.35, 0.6] })
+
+    sections.forEach((section) => observer.observe(section))
+    return () => observer.disconnect()
+  }, [])
 
   if (projectKey && projectData[projectKey]) {
     return <ProjectCaseStudy projectKey={projectKey} />
@@ -134,10 +152,10 @@ function App() {
           AG
         </a>
         <nav className="flex gap-6 text-sm md:gap-10">
-          <a href="#inicio">Início</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#contato">Contato</a>
+          <a className={activeSection === 'inicio' ? 'nav-active' : ''} aria-current={activeSection === 'inicio' ? 'location' : undefined} href="#inicio">Início</a>
+          <a className={activeSection === 'projetos' ? 'nav-active' : ''} aria-current={activeSection === 'projetos' ? 'location' : undefined} href="#projetos">Projetos</a>
+          <a className={activeSection === 'sobre' ? 'nav-active' : ''} aria-current={activeSection === 'sobre' ? 'location' : undefined} href="#sobre">Sobre</a>
+          <a className={activeSection === 'contato' ? 'nav-active' : ''} aria-current={activeSection === 'contato' ? 'location' : undefined} href="#contato">Contato</a>
         </nav> 
       </header>
  
