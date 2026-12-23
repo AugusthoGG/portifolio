@@ -172,12 +172,12 @@ function App() {
             </p>
           </div>
           <div>
-            <img height={42} width={42} src="public/database.png" alt="" />
-            <img height={42} width={42} src="public/javascript.png" alt="" />
-            <img height={42} width={42} src="public/python.png" alt="" />
-            <img height={42} width={42} src="public/react.png" alt="" />
-            <img height={42} width={42} src="public/supabase.png" alt="" />
-            <img height={42} width={42} src="public/typescript.png" alt="" />
+            <img height={42} width={42} src="/database.png" alt="" />
+            <img height={42} width={42} src="/javascript.png" alt="" />
+            <img height={42} width={42} src="/python.png" alt="" />
+            <img height={42} width={42} src="/react.png" alt="" />
+            <img height={42} width={42} src="/supabase.png" alt="" />
+            <img height={42} width={42} src="/typescript.png" alt="" />
           </div>
         </div>
       </section>
