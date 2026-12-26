@@ -756,6 +756,69 @@ h1 span {
   font-size: 1.25rem;
 }
 
+@media (min-width: 701px) and (max-width: 1024px) {
+  header {
+    left: 1rem;
+    right: 1rem;
+    padding: 1.5rem clamp(1.5rem, 5vw, 3rem);
+  }
+
+  header nav { gap: clamp(1.25rem, 3vw, 2rem); }
+
+  #inicio {
+    min-height: 72vh;
+    padding-left: clamp(2rem, 6vw, 4rem);
+    padding-right: clamp(2rem, 6vw, 4rem);
+  }
+
+  #inicio > span { right: 1rem; font-size: 36vw; }
+  h1 { font-size: clamp(5rem, 10vw, 7rem); }
+  #inicio .tecnologias p { font-size: clamp(1.8rem, 3.8vw, 2.3rem); }
+
+  #projetos { padding-left: clamp(2rem, 6vw, 4rem); padding-right: clamp(2rem, 6vw, 4rem); }
+  .projetos-intro { grid-template-columns: 1fr 0.8fr; gap: 2rem; }
+  .projetos-intro h2 { font-size: clamp(4rem, 7vw, 5.5rem); }
+  .projetos-description { padding-left: 1.5rem; font-size: 1.05rem; }
+
+  .projeto-item {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 2rem 0;
+  }
+  .projeto-item > .projeto-visual {
+    position: relative;
+    top: auto;
+    left: auto;
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    width: min(100%, 24rem);
+    min-height: 11rem;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .projeto-conteudo { grid-column: 2; grid-row: 1; min-width: 0; }
+  .projeto-link { grid-column: 2; grid-row: 3; justify-self: start; }
+  .projeto-item:hover .projeto-conteudo { margin-left: 0; }
+
+  .case-study { padding-left: clamp(2rem, 5vw, 4rem); padding-right: clamp(2rem, 5vw, 4rem); }
+  .case-study-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    width: min(100%, 48rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .case-study-content > div { min-width: 0; }
+  .case-study-content h1 { white-space: normal; }
+  .case-study-preview { width: 100%; min-height: 20rem; }
+  .talhao-carousel { max-width: 36rem; }
+
+  .contato-grid { gap: 2rem; }
+  .contato-links { padding-left: 2rem; }
+}
+
 @media (max-width: 700px) {
   header {
     left: 0.75rem;
